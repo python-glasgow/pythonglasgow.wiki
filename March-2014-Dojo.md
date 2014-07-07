@@ -2,7 +2,7 @@
 
 https://github.com/python-glasgow/dojo-dojogenerator
 
-# The Ideas
+## The Ideas
 
 * Crossword generator (Dougal Matthews) - Given a set of words, create a valid crossword.
 * The birthday kata (Kevin McDermott) - http://matteo.vaccari.name/blog/archives/154
