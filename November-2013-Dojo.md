@@ -1,4 +1,4 @@
-## The code
+## The Code
 
 https://github.com/python-glasgow/dojo-json2csv
 
