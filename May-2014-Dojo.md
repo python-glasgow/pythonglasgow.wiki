@@ -1,5 +1,3 @@
-# May 2014 Dojo
-
 ## The Code
 
 https://github.com/python-glasgow/dojo-blackjack
