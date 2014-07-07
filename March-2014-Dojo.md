@@ -6,3 +6,5 @@ Add your Dojo idea here with your name, followed by one or two sentences providi
 * Implement STV (or similar) for voting on Dojo proposals (Kevin McDermott).
 * Sudoku solver (Andrew Aitken) - Solve a Sudoku puzzle
 * Darts checkout calculator (Andrew Aitken) - Calculate darts to throw to checkout, should finish on a double.
+
+![](https://dl.dropboxusercontent.com/u/14255217/images/2014-03-11%2021.38.49.jpg)
