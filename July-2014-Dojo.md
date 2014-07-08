@@ -2,3 +2,4 @@ Add your Dojo idea here with your name, followed by one or two sentences providi
 
 - Crossword generator (Dougal Matthews) - Given a set of words, create a valid crossword.
 - Game of life (ASCII) - Andy
+- Battleships - Andy
