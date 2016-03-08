@@ -1,3 +1,3 @@
 # Dojo Ideas!
 
-- Add them to the list...
+- The birthday kata (Dougal Matthews) - http://matteo.vaccari.name/blog/archives/154
