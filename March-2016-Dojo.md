@@ -1,3 +1,3 @@
 # Dojo Ideas!
 
-![Ideas](https://dl.dropboxusercontent.com/content_link/bcBPQUt35WAwisdAffHtqcvXrcBqFrSK1Jy1JC8seXOFJtRy5Dj1BVJgicaFzUxG/file?dl=1)
+![Ideas](https://dl.dropboxusercontent.com/u/14255217/images/2016-03-08%2019.03.00.jpg)
